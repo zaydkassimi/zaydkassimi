@@ -1,4 +1,4 @@
-[![Header](https://github.com/zaydkassimi/zaydkassimi/blob/main/gg.png?raw=true "Header")](https://github.com/zaydkassimi)
+[![Header](https://github.com/zaydkassimi/zaydkassimi/blob/main/cover.png?raw=true "Header")](https://github.com/zaydkassimi)
 
 ---
 
